@@ -38,6 +38,6 @@ http://tvratu.my.id/nissa/index.mpd?id=782&type=dash
 #EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="ALL TV" group-logo="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Television_icon.png/512px-Television_icon.png",MENTARI TV HD
 https://tvratu.my.id/nissa/index.mpd?id=8237&type=dash
 
-#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/indosiar.png" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", MENTARI TV
+#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/indosiar.png" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", MENTARI
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=mentaritv
