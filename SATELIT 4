@@ -27,10 +27,6 @@ http://qtv.my.id/vision/index.m3u8?id=4
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 https://vidsemar.pages.dev/terraluna3/205.mpd
 
-#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/indosiar.png" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", MENTARI TV
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=mentaritv
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Television_icon.png/512px-Television_icon.png" group-title="ALL TV" group-logo="", ANTV HD
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
